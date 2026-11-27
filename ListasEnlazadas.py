@@ -75,3 +75,19 @@ Mi_lista.Insertar_Nodo_al_inicio(2)
 Mi_lista.Insertar_Nodo_al_inicio(1)
 Mi_lista.Insertar_Nodo_al_final(56)
 Mi_lista.imprimir_ListaEnlazada()
+
+class Nodo:
+    def __init__(self, nombre, es_carpeta):
+        self.nombre = nombre
+        self.es_carpeta = es_carpeta
+        self.hijos = []   # una carpeta puede tener N hijos
+
+
+grafo = {
+    "Ana":   {"Luis", "Sofía", "Pedro"},
+    "Luis":  {"Ana", "Sofía", "Marco"},
+    "Sofía": {"Ana", "Luis"},
+}
+
+# Amigos en común = intersección de conjuntos
+en_comun = grafo["Ana"] & grafo["Luis"]   # {"Sofía"}
